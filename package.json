@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  },
+
+  "scripts": {
+    "dev": "concurrently \"browser-sync start --server --files --port 3000\" \"npx tailwindcss -i src/input.css -o src/output.css --watch\" ",
+    "build": "npx tailwindcss -i src/input.css -o src/output.css --minify"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "concurrently": "^9.2.1"
+  }
+}
